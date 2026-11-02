@@ -1,0 +1,322 @@
+2026-03-31 23:11:51,200 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-03-31 23:11:51,200 | INFO |   Classic  dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-03-31 23:11:51,204 | INFO |   Technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-03-31 23:12:33,102 | INFO |   ✅ classic_5min  (125 features)
+2026-03-31 23:12:33,454 | INFO |   ✅ technical_5min  (140 features)
+2026-03-31 23:12:35,190 | INFO |   ✅ classic_15min  (125 features)
+2026-03-31 23:12:35,410 | INFO |   ✅ technical_15min  (140 features)
+2026-03-31 23:12:35,842 | INFO |   ✅ classic_45min  (125 features)
+2026-03-31 23:12:35,950 | INFO |   ✅ technical_45min  (139 features)
+2026-03-31 23:12:36,297 | INFO |   ✅ classic_1h  (125 features)
+2026-03-31 23:12:36,465 | INFO |   ✅ technical_1h  (140 features)
+2026-03-31 23:12:37,785 | INFO |   ✅ classic_2h  (125 features)
+2026-03-31 23:12:38,073 | INFO |   ✅ technical_2h  (139 features)
+2026-03-31 23:12:39,177 | INFO |   ✅ classic_4h  (125 features)
+2026-03-31 23:12:39,415 | INFO |   ✅ technical_4h  (140 features)
+2026-03-31 23:12:39,803 | INFO |   ✅ classic_1d  (125 features)
+2026-03-31 23:12:39,871 | INFO |   ✅ technical_1d  (138 features)
+2026-03-31 23:12:40,015 | INFO |   ✅ classic_1W  (125 features)
+2026-03-31 23:12:40,067 | INFO |   ✅ technical_1W  (137 features)
+2026-03-31 23:12:40,067 | INFO | ✅ تم تحميل 16 موديل
+2026-03-31 23:12:40,071 | INFO | ✅ Silver API startup completed
+2026-03-31 23:23:37,704 | INFO | 📡 جلب 350 شمعة | XAG/USD | 1h
+2026-03-31 23:23:42,176 | INFO | ✅ 350 شمعة | آخر: 2026-04-01 08:00:00
+2026-03-31 23:26:30,446 | INFO | 📡 جلب 250 شمعة | XAG/USD | 4h
+2026-03-31 23:26:33,674 | INFO | ✅ 250 شمعة | آخر: 2026-04-01 07:00:00
+2026-03-31 23:27:04,567 | INFO | 📡 جلب 350 شمعة | XAG/USD | 45min
+2026-03-31 23:27:07,186 | INFO | ✅ 350 شمعة | آخر: 2026-04-01 07:45:00
+2026-03-31 23:27:38,628 | INFO | 📡 جلب 200 شمعة | XAG/USD | 1d
+2026-03-31 23:27:41,181 | INFO | ✅ 200 شمعة | آخر: 2026-04-01 00:00:00
+2026-03-31 23:54:56,276 | INFO | 📡 جلب 120 شمعة | XAG/USD | 1W
+2026-03-31 23:54:59,860 | INFO | ✅ 120 شمعة | آخر: 2026-03-30 00:00:00
+2026-03-31 23:55:39,630 | INFO | 📡 جلب 120 شمعة | XAG/USD | 1W
+2026-03-31 23:55:43,733 | INFO | ✅ 120 شمعة | آخر: 2026-03-30 00:00:00
+2026-04-01 00:03:45,967 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-04-01 00:03:45,967 | INFO |   Classic  dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-04-01 00:03:45,975 | INFO |   Technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-04-01 00:03:50,961 | INFO |   ✅ classic_5min  (125 features)
+2026-04-01 00:03:50,977 | INFO |   ✅ technical_5min  (140 features)
+2026-04-01 00:03:51,062 | INFO |   ✅ classic_15min  (125 features)
+2026-04-01 00:03:51,093 | INFO |   ✅ technical_15min  (140 features)
+2026-04-01 00:03:51,177 | INFO |   ✅ classic_45min  (125 features)
+2026-04-01 00:03:51,193 | INFO |   ✅ technical_45min  (139 features)
+2026-04-01 00:03:51,278 | INFO |   ✅ classic_1h  (125 features)
+2026-04-01 00:03:51,293 | INFO |   ✅ technical_1h  (140 features)
+2026-04-01 00:03:51,362 | INFO |   ✅ classic_2h  (125 features)
+2026-04-01 00:03:51,378 | INFO |   ✅ technical_2h  (139 features)
+2026-04-01 00:03:51,447 | INFO |   ✅ classic_4h  (125 features)
+2026-04-01 00:03:51,463 | INFO |   ✅ technical_4h  (140 features)
+2026-04-01 00:03:51,509 | INFO |   ✅ classic_1d  (125 features)
+2026-04-01 00:03:51,516 | INFO |   ✅ technical_1d  (138 features)
+2026-04-01 00:03:51,563 | INFO |   ✅ classic_1W  (125 features)
+2026-04-01 00:03:51,563 | INFO |   ✅ technical_1W  (137 features)
+2026-04-01 00:03:51,563 | INFO | ✅ تم تحميل 16 موديل
+2026-04-01 00:03:51,563 | INFO | ✅ Silver API startup completed
+2026-09-17 16:16:36,495 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-17 16:16:36,791 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-17 16:16:36,860 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-17 16:16:36,873 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-17 16:16:36,881 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-17 16:16:36,926 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-17 16:16:36,927 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-17 16:16:36,940 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-17 16:16:36,941 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-17 16:16:36,942 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-17 16:16:36,944 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-17 16:16:36,944 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-17 16:16:36,971 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-17 16:16:36,974 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-17 16:16:36,974 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-17 16:16:46,837 | INFO |   ✅ classic_5min  (125 features)
+2026-09-17 16:16:47,010 | INFO |   ✅ classic_5min  (125 features)
+2026-09-17 16:16:47,254 | INFO |   ✅ classic_5min  (125 features)
+2026-09-17 16:16:47,324 | INFO |   ✅ technical_5min  (140 features)
+2026-09-17 16:16:47,325 | INFO |   ✅ technical_5min  (140 features)
+2026-09-17 16:16:47,359 | INFO |   ✅ technical_5min  (140 features)
+2026-09-17 16:16:47,660 | INFO |   ✅ ict_5min  (112 features)
+2026-09-17 16:16:47,674 | INFO |   ✅ ict_5min  (112 features)
+2026-09-17 16:16:47,684 | INFO |   ✅ ict_5min  (112 features)
+2026-09-17 16:16:48,049 | INFO |   ✅ smc_5min  (125 features)
+2026-09-17 16:16:48,084 | INFO |   ✅ smc_5min  (125 features)
+2026-09-17 16:16:48,144 | INFO |   ✅ smc_5min  (125 features)
+2026-09-17 16:16:48,661 | INFO |   ✅ classic_15min  (125 features)
+2026-09-17 16:16:48,671 | INFO |   ✅ classic_15min  (125 features)
+2026-09-17 16:16:48,679 | INFO |   ✅ classic_15min  (125 features)
+2026-09-17 16:16:48,814 | INFO |   ✅ technical_15min  (140 features)
+2026-09-17 16:16:48,824 | INFO |   ✅ technical_15min  (140 features)
+2026-09-17 16:16:48,844 | INFO |   ✅ technical_15min  (140 features)
+2026-09-17 16:16:48,932 | INFO |   ✅ ict_15min  (112 features)
+2026-09-17 16:16:48,937 | INFO |   ✅ ict_15min  (112 features)
+2026-09-17 16:16:48,968 | INFO |   ✅ ict_15min  (112 features)
+2026-09-17 16:16:50,137 | INFO |   ✅ smc_15min  (125 features)
+2026-09-17 16:16:50,163 | INFO |   ✅ smc_15min  (125 features)
+2026-09-17 16:16:50,169 | INFO |   ✅ smc_15min  (125 features)
+2026-09-17 16:16:50,581 | INFO |   ✅ classic_45min  (125 features)
+2026-09-17 16:16:50,597 | INFO |   ✅ classic_45min  (125 features)
+2026-09-17 16:16:50,607 | INFO |   ✅ classic_45min  (125 features)
+2026-09-17 16:16:50,693 | INFO |   ✅ technical_45min  (139 features)
+2026-09-17 16:16:50,712 | INFO |   ✅ technical_45min  (139 features)
+2026-09-17 16:16:50,712 | INFO |   ✅ technical_45min  (139 features)
+2026-09-17 16:16:50,772 | INFO |   ✅ ict_45min  (112 features)
+2026-09-17 16:16:50,777 | INFO |   ✅ ict_45min  (112 features)
+2026-09-17 16:16:50,782 | INFO |   ✅ ict_45min  (112 features)
+2026-09-17 16:16:50,889 | INFO |   ✅ smc_45min  (125 features)
+2026-09-17 16:16:50,889 | INFO |   ✅ smc_45min  (125 features)
+2026-09-17 16:16:50,897 | INFO |   ✅ smc_45min  (125 features)
+2026-09-17 16:16:51,861 | INFO |   ✅ classic_1h  (125 features)
+2026-09-17 16:16:51,861 | INFO |   ✅ classic_1h  (125 features)
+2026-09-17 16:16:51,861 | INFO |   ✅ classic_1h  (125 features)
+2026-09-17 16:16:53,266 | INFO |   ✅ technical_1h  (140 features)
+2026-09-17 16:16:53,278 | INFO |   ✅ technical_1h  (140 features)
+2026-09-17 16:16:53,348 | INFO |   ✅ technical_1h  (140 features)
+2026-09-17 16:16:54,786 | INFO |   ✅ ict_1h  (112 features)
+2026-09-17 16:16:54,816 | INFO |   ✅ ict_1h  (112 features)
+2026-09-17 16:16:54,860 | INFO |   ✅ ict_1h  (112 features)
+2026-09-17 16:16:54,922 | INFO |   ✅ smc_1h  (125 features)
+2026-09-17 16:16:54,926 | INFO |   ✅ smc_1h  (125 features)
+2026-09-17 16:16:54,928 | INFO |   ✅ smc_1h  (125 features)
+2026-09-17 16:16:56,294 | INFO |   ✅ classic_2h  (125 features)
+2026-09-17 16:16:56,323 | INFO |   ✅ classic_2h  (125 features)
+2026-09-17 16:16:56,418 | INFO |   ✅ classic_2h  (125 features)
+2026-09-17 16:16:56,838 | INFO |   ✅ technical_2h  (139 features)
+2026-09-17 16:16:56,876 | INFO |   ✅ technical_2h  (139 features)
+2026-09-17 16:16:56,888 | INFO |   ✅ technical_2h  (139 features)
+2026-09-17 16:16:57,220 | INFO |   ✅ ict_2h  (112 features)
+2026-09-17 16:16:57,248 | INFO |   ✅ ict_2h  (112 features)
+2026-09-17 16:16:57,322 | INFO |   ✅ ict_2h  (112 features)
+2026-09-17 16:16:57,743 | INFO |   ✅ smc_2h  (125 features)
+2026-09-17 16:16:57,774 | INFO |   ✅ smc_2h  (125 features)
+2026-09-17 16:16:57,794 | INFO |   ✅ smc_2h  (125 features)
+2026-09-17 16:16:58,179 | INFO |   ✅ classic_4h  (125 features)
+2026-09-17 16:16:58,228 | INFO |   ✅ classic_4h  (125 features)
+2026-09-17 16:16:58,288 | INFO |   ✅ classic_4h  (125 features)
+2026-09-17 16:16:58,500 | INFO |   ✅ technical_4h  (140 features)
+2026-09-17 16:16:58,631 | INFO |   ✅ technical_4h  (140 features)
+2026-09-17 16:16:58,651 | INFO |   ✅ technical_4h  (140 features)
+2026-09-17 16:16:59,995 | INFO |   ✅ ict_4h  (112 features)
+2026-09-17 16:17:00,043 | INFO |   ✅ ict_4h  (112 features)
+2026-09-17 16:17:00,111 | INFO |   ✅ ict_4h  (112 features)
+2026-09-17 16:17:01,265 | INFO |   ✅ smc_4h  (125 features)
+2026-09-17 16:17:01,277 | INFO |   ✅ smc_4h  (125 features)
+2026-09-17 16:17:01,381 | INFO |   ✅ smc_4h  (125 features)
+2026-09-17 16:17:02,121 | INFO |   ✅ classic_1d  (125 features)
+2026-09-17 16:17:02,157 | INFO |   ✅ classic_1d  (125 features)
+2026-09-17 16:17:02,186 | INFO |   ✅ classic_1d  (125 features)
+2026-09-17 16:17:02,424 | INFO |   ✅ technical_1d  (138 features)
+2026-09-17 16:17:02,438 | INFO |   ✅ technical_1d  (138 features)
+2026-09-17 16:17:02,438 | INFO |   ✅ technical_1d  (138 features)
+2026-09-17 16:17:03,429 | INFO |   ✅ ict_1d  (112 features)
+2026-09-17 16:17:03,545 | INFO |   ✅ ict_1d  (112 features)
+2026-09-17 16:17:03,584 | INFO |   ✅ ict_1d  (112 features)
+2026-09-17 16:17:03,670 | INFO |   ✅ smc_1d  (125 features)
+2026-09-17 16:17:04,079 | INFO |   ✅ smc_1d  (125 features)
+2026-09-17 16:17:04,103 | INFO |   ✅ smc_1d  (125 features)
+2026-09-17 16:17:04,325 | INFO |   ✅ classic_1W  (125 features)
+2026-09-17 16:17:04,329 | INFO |   ✅ classic_1W  (125 features)
+2026-09-17 16:17:04,345 | INFO |   ✅ classic_1W  (125 features)
+2026-09-17 16:17:04,437 | INFO |   ✅ technical_1W  (137 features)
+2026-09-17 16:17:04,461 | INFO |   ✅ technical_1W  (137 features)
+2026-09-17 16:17:04,466 | INFO |   ✅ technical_1W  (137 features)
+2026-09-17 16:17:05,214 | INFO |   ✅ ict_1W  (98 features)
+2026-09-17 16:17:05,252 | INFO |   ✅ ict_1W  (98 features)
+2026-09-17 16:17:05,258 | INFO |   ✅ ict_1W  (98 features)
+2026-09-17 16:17:05,396 | INFO |   ✅ smc_1W  (102 features)
+2026-09-17 16:17:05,448 | INFO |   ✅ smc_1W  (102 features)
+2026-09-17 16:17:05,448 | INFO |   ✅ smc_1W  (102 features)
+2026-09-17 16:17:05,474 | INFO | ✅ تم تحميل 32 موديل
+2026-09-17 16:17:05,486 | INFO | ✅ تم تحميل 32 موديل
+2026-09-17 16:17:05,538 | INFO | ✅ تم تحميل 32 موديل
+2026-09-17 16:17:05,601 | INFO | ✅ Silver API startup completed
+2026-09-17 16:17:05,620 | INFO | ✅ Silver API startup completed
+2026-09-17 16:17:05,669 | INFO | ✅ Silver API startup completed
+2026-09-17 16:28:14,776 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-17 16:28:14,776 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-17 16:28:14,776 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-17 16:28:14,783 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-17 16:28:14,783 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-17 16:28:15,634 | INFO |   ✅ classic_5min  (125 features)
+2026-09-17 16:28:15,655 | INFO |   ✅ technical_5min  (140 features)
+2026-09-17 16:28:15,693 | INFO |   ✅ ict_5min  (112 features)
+2026-09-17 16:28:15,733 | INFO |   ✅ smc_5min  (125 features)
+2026-09-17 16:28:15,839 | INFO |   ✅ classic_15min  (125 features)
+2026-09-17 16:28:15,873 | INFO |   ✅ technical_15min  (140 features)
+2026-09-17 16:28:15,889 | INFO |   ✅ ict_15min  (112 features)
+2026-09-17 16:28:15,902 | INFO |   ✅ smc_15min  (125 features)
+2026-09-17 16:28:15,993 | INFO |   ✅ classic_45min  (125 features)
+2026-09-17 16:28:16,013 | INFO |   ✅ technical_45min  (139 features)
+2026-09-17 16:28:16,033 | INFO |   ✅ ict_45min  (112 features)
+2026-09-17 16:28:16,090 | INFO |   ✅ smc_45min  (125 features)
+2026-09-17 16:28:16,187 | INFO |   ✅ classic_1h  (125 features)
+2026-09-17 16:28:16,207 | INFO |   ✅ technical_1h  (140 features)
+2026-09-17 16:28:16,280 | INFO |   ✅ ict_1h  (112 features)
+2026-09-17 16:28:16,286 | INFO |   ✅ smc_1h  (125 features)
+2026-09-17 16:28:16,359 | INFO |   ✅ classic_2h  (125 features)
+2026-09-17 16:28:16,373 | INFO |   ✅ technical_2h  (139 features)
+2026-09-17 16:28:16,384 | INFO |   ✅ ict_2h  (112 features)
+2026-09-17 16:28:16,469 | INFO |   ✅ smc_2h  (125 features)
+2026-09-17 16:28:16,543 | INFO |   ✅ classic_4h  (125 features)
+2026-09-17 16:28:16,558 | INFO |   ✅ technical_4h  (140 features)
+2026-09-17 16:28:16,631 | INFO |   ✅ ict_4h  (112 features)
+2026-09-17 16:28:16,705 | INFO |   ✅ smc_4h  (125 features)
+2026-09-17 16:28:16,763 | INFO |   ✅ classic_1d  (125 features)
+2026-09-17 16:28:16,773 | INFO |   ✅ technical_1d  (138 features)
+2026-09-17 16:28:16,834 | INFO |   ✅ ict_1d  (112 features)
+2026-09-17 16:28:16,839 | INFO |   ✅ smc_1d  (125 features)
+2026-09-17 16:28:16,889 | INFO |   ✅ classic_1W  (125 features)
+2026-09-17 16:28:16,899 | INFO |   ✅ technical_1W  (137 features)
+2026-09-17 16:28:16,903 | INFO |   ✅ ict_1W  (98 features)
+2026-09-17 16:28:16,916 | INFO |   ✅ smc_1W  (102 features)
+2026-09-17 16:28:16,916 | INFO | ✅ تم تحميل 32 موديل
+2026-09-17 16:28:16,916 | INFO | ✅ Silver API startup completed
+2026-09-17 16:40:22,712 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-17 16:40:22,712 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-17 16:40:22,712 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-17 16:40:22,712 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-17 16:40:22,712 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-17 16:40:23,193 | INFO |   ✅ classic_5min  (125 features)
+2026-09-17 16:40:23,209 | INFO |   ✅ technical_5min  (140 features)
+2026-09-17 16:40:23,266 | INFO |   ✅ ict_5min  (112 features)
+2026-09-17 16:40:23,292 | INFO |   ✅ smc_5min  (125 features)
+2026-09-17 16:40:23,399 | INFO |   ✅ classic_15min  (125 features)
+2026-09-17 16:40:23,429 | INFO |   ✅ technical_15min  (140 features)
+2026-09-17 16:40:23,450 | INFO |   ✅ ict_15min  (112 features)
+2026-09-17 16:40:23,465 | INFO |   ✅ smc_15min  (125 features)
+2026-09-17 16:40:23,559 | INFO |   ✅ classic_45min  (125 features)
+2026-09-17 16:40:23,586 | INFO |   ✅ technical_45min  (139 features)
+2026-09-17 16:40:23,593 | INFO |   ✅ ict_45min  (112 features)
+2026-09-17 16:40:23,625 | INFO |   ✅ smc_45min  (125 features)
+2026-09-17 16:40:23,711 | INFO |   ✅ classic_1h  (125 features)
+2026-09-17 16:40:23,743 | INFO |   ✅ technical_1h  (140 features)
+2026-09-17 16:40:23,824 | INFO |   ✅ ict_1h  (112 features)
+2026-09-17 16:40:23,830 | INFO |   ✅ smc_1h  (125 features)
+2026-09-17 16:40:23,907 | INFO |   ✅ classic_2h  (125 features)
+2026-09-17 16:40:23,922 | INFO |   ✅ technical_2h  (139 features)
+2026-09-17 16:40:23,934 | INFO |   ✅ ict_2h  (112 features)
+2026-09-17 16:40:24,023 | INFO |   ✅ smc_2h  (125 features)
+2026-09-17 16:40:24,099 | INFO |   ✅ classic_4h  (125 features)
+2026-09-17 16:40:24,114 | INFO |   ✅ technical_4h  (140 features)
+2026-09-17 16:40:24,187 | INFO |   ✅ ict_4h  (112 features)
+2026-09-17 16:40:24,328 | INFO |   ✅ smc_4h  (125 features)
+2026-09-17 16:40:24,431 | INFO |   ✅ classic_1d  (125 features)
+2026-09-17 16:40:24,452 | INFO |   ✅ technical_1d  (138 features)
+2026-09-17 16:40:24,533 | INFO |   ✅ ict_1d  (112 features)
+2026-09-17 16:40:24,546 | INFO |   ✅ smc_1d  (125 features)
+2026-09-17 16:40:24,673 | INFO |   ✅ classic_1W  (125 features)
+2026-09-17 16:40:24,840 | INFO |   ✅ technical_1W  (137 features)
+2026-09-17 16:40:24,895 | INFO |   ✅ ict_1W  (98 features)
+2026-09-17 16:40:24,910 | INFO |   ✅ smc_1W  (102 features)
+2026-09-17 16:40:24,910 | INFO | ✅ تم تحميل 32 موديل
+2026-09-17 16:40:24,914 | INFO | ✅ Silver API startup completed
+2026-09-20 14:18:17,027 | INFO | 🔄 جاري تحميل موديلات الفضة ...
+2026-09-20 14:18:17,037 | INFO |   classic dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_classic
+2026-09-20 14:18:17,042 | INFO |   technical dir: C:\Users\Hp\Documents\Trading\silver\silver_models\silver_technical
+2026-09-20 14:18:17,043 | INFO |   ict dir: C:\Users\Hp\Documents\Trading\silver\silver_models\ict_silver
+2026-09-20 14:18:17,044 | INFO |   smc dir: C:\Users\Hp\Documents\Trading\silver\silver_models\smc_silver
+2026-09-20 14:18:19,512 | INFO |   ✅ classic_5min  (125 features)
+2026-09-20 14:18:19,591 | INFO |   ✅ technical_5min  (140 features)
+2026-09-20 14:18:19,718 | INFO |   ✅ ict_5min  (112 features)
+2026-09-20 14:18:19,831 | INFO |   ✅ smc_5min  (125 features)
+2026-09-20 14:18:20,082 | INFO |   ✅ classic_15min  (125 features)
+2026-09-20 14:18:20,203 | INFO |   ✅ technical_15min  (140 features)
+2026-09-20 14:18:20,347 | INFO |   ✅ ict_15min  (112 features)
+2026-09-20 14:18:20,627 | INFO |   ✅ smc_15min  (125 features)
+2026-09-20 14:18:21,137 | INFO |   ✅ classic_45min  (125 features)
+2026-09-20 14:18:21,257 | INFO |   ✅ technical_45min  (139 features)
+2026-09-20 14:18:21,345 | INFO |   ✅ ict_45min  (112 features)
+2026-09-20 14:18:21,407 | INFO |   ✅ smc_45min  (125 features)
+2026-09-20 14:18:21,547 | INFO |   ✅ classic_1h  (125 features)
+2026-09-20 14:18:21,597 | INFO |   ✅ technical_1h  (140 features)
+2026-09-20 14:18:21,737 | INFO |   ✅ ict_1h  (112 features)
+2026-09-20 14:18:21,767 | INFO |   ✅ smc_1h  (125 features)
+2026-09-20 14:18:21,988 | INFO |   ✅ classic_2h  (125 features)
+2026-09-20 14:18:22,032 | INFO |   ✅ technical_2h  (139 features)
+2026-09-20 14:18:22,297 | INFO |   ✅ ict_2h  (112 features)
+2026-09-20 14:18:23,027 | INFO |   ✅ smc_2h  (125 features)
+2026-09-20 14:18:23,172 | INFO |   ✅ classic_4h  (125 features)
+2026-09-20 14:18:23,287 | INFO |   ✅ technical_4h  (140 features)
+2026-09-20 14:18:23,422 | INFO |   ✅ ict_4h  (112 features)
+2026-09-20 14:18:23,547 | INFO |   ✅ smc_4h  (125 features)
+2026-09-20 14:18:23,647 | INFO |   ✅ classic_1d  (125 features)
+2026-09-20 14:18:23,702 | INFO |   ✅ technical_1d  (138 features)
+2026-09-20 14:18:23,842 | INFO |   ✅ ict_1d  (112 features)
+2026-09-20 14:18:23,892 | INFO |   ✅ smc_1d  (125 features)
+2026-09-20 14:18:23,989 | INFO |   ✅ classic_1W  (125 features)
+2026-09-20 14:18:24,037 | INFO |   ✅ technical_1W  (137 features)
+2026-09-20 14:18:24,077 | INFO |   ✅ ict_1W  (98 features)
+2026-09-20 14:18:24,133 | INFO |   ✅ smc_1W  (102 features)
+2026-09-20 14:18:24,133 | INFO | ✅ تم تحميل 32 موديل
+2026-09-20 14:18:24,133 | INFO | ✅ Silver API startup completed
+2026-09-20 14:19:53,660 | INFO | 📡 جلب 350 شمعة | XAG/USD | 1h
+2026-09-20 14:19:59,527 | INFO | ✅ 350 شمعة | آخر: 2026-09-20 21:00:00
+2026-09-20 14:20:18,881 | INFO | 📡 جلب 300 شمعة | XAG/USD | 2h
+2026-09-20 14:20:23,737 | INFO | ✅ 300 شمعة | آخر: 2026-09-20 21:00:00
+2026-09-20 14:20:23,753 | INFO | 📡 جلب 300 شمعة | XAU/USD | 2h
+2026-09-20 14:20:25,921 | INFO | ✅ 300 شمعة | آخر: 2026-09-20 21:00:00
+2026-09-20 14:20:26,545 | INFO | 📡 جلب 200 شمعة | XAG/USD | 1day
+2026-09-20 14:20:28,760 | INFO | ✅ 200 شمعة | آخر: 2026-09-20 00:00:00
+2026-09-20 14:20:29,043 | INFO | 📡 جلب 200 شمعة | XAU/USD | 1day
+2026-09-20 14:20:31,297 | INFO | ✅ 200 شمعة | آخر: 2026-09-20 00:00:00
+2026-09-20 14:20:47,836 | INFO | 📡 جلب 250 شمعة | XAG/USD | 4h
+2026-09-20 14:20:50,102 | INFO | ✅ 250 شمعة | آخر: 2026-09-20 19:00:00
+2026-09-20 14:20:51,666 | INFO | 📡 جلب 300 شمعة | XAU/USD | 1day
+2026-09-20 14:20:53,904 | INFO | ✅ 300 شمعة | آخر: 2026-09-20 00:00:00
+2026-09-20 14:21:13,970 | INFO | 📡 جلب 200 شمعة | XAG/USD | 1day
+2026-09-20 14:21:16,317 | INFO | ✅ 200 شمعة | آخر: 2026-09-20 00:00:00
+2026-09-20 14:21:23,972 | INFO | 📡 جلب 120 شمعة | XAG/USD | 1week
+2026-09-20 14:21:26,482 | INFO | ✅ 120 شمعة | آخر: 2026-09-14 00:00:00
+2026-09-20 14:21:34,765 | INFO | 📡 جلب 250 شمعة | XAG/USD | 4h
+2026-09-20 14:21:37,591 | INFO | ✅ 250 شمعة | آخر: 2026-09-20 19:00:00
+2026-09-20 14:21:51,171 | INFO | 📡 جلب 300 شمعة | XAG/USD | 2h
+2026-09-20 14:21:53,320 | INFO | ✅ 300 شمعة | آخر: 2026-09-20 21:00:00
+2026-09-20 14:22:02,273 | INFO | 📡 جلب 350 شمعة | XAG/USD | 1h
+2026-09-20 14:22:04,475 | INFO | ✅ 350 شمعة | آخر: 2026-09-20 21:00:00
+2026-09-20 14:22:17,026 | INFO | 📡 جلب 350 شمعة | XAG/USD | 45min
+2026-09-20 14:22:20,382 | INFO | ✅ 350 شمعة | آخر: 2026-09-20 21:15:00
+2026-09-20 14:22:30,082 | INFO | 📡 جلب 400 شمعة | XAG/USD | 15min
+2026-09-20 14:22:32,296 | INFO | ✅ 400 شمعة | آخر: 2026-09-20 21:15:00
+2026-09-20 14:22:39,176 | INFO | 📡 جلب 500 شمعة | XAG/USD | 5min
+2026-09-20 14:22:41,612 | INFO | ✅ 500 شمعة | آخر: 2026-09-20 21:20:00
+2026-09-20 14:31:13,243 | INFO | 📡 جلب 500 شمعة | XAG/USD | 5min
+2026-09-20 14:31:18,844 | INFO | ✅ 500 شمعة | آخر: 2026-09-20 21:30:00
+2026-09-20 14:31:28,059 | INFO | 📡 جلب 400 شمعة | XAG/USD | 15min
+2026-09-20 14:31:30,917 | INFO | ✅ 400 شمعة | آخر: 2026-09-20 21:30:00
